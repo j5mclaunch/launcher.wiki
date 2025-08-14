@@ -8,8 +8,8 @@ Installing mods on this launcher is similar to how you would on betacraft on the
 1. Download the zip containing the classes
 2. Extract the zip into its own folder
 3. Go to `[USER FOLDER]/Library/Application Support/minecraft/versions`
-4. Rename the jar for the version you want to mod from `version.jar` to `version.zip` and then extract it to a folder named `version.jar`
-5. Copy the classes from the folder you made earlier into the new `version.jar` folder
+4. Copy the jar for the version you want and rename it to `version.zip` and then extract it to a folder named `version-modded.jar`
+5. Copy the classes from the folder you made earlier into the new `version-modded.jar` folder
 
 If you did this correct, it SHOULD launch and have the mod installed. If it didn't get the launcher logs from the Console app
 
